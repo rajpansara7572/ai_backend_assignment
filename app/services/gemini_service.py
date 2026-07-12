@@ -10,7 +10,7 @@ if settings.GEMINI_API_KEY:
 else:
     logger.warning("GEMINI_API_KEY is not set in the environment variables.")
 
-def generate_text(prompt: str, model_name: str = "gemini-1.5-flash") -> str:
+def generate_text(prompt: str, model_name: str = "gemini-2.5-flash") -> str:
     """
     Reusable function to generate text using Google's Gemini API.
     Provides comprehensive exception handling for reliable integration.
